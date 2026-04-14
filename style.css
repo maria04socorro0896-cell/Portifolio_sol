@@ -1,0 +1,244 @@
+:root {
+    --color-primary: #fbfcfc;
+    --dark-color: #e7e1e5bf;
+    --light-bg: #000000;
+    --white: #0a0b0e;
+    --header-bg: #797777;
+    --input-bg: #bbacac;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', sans-serif;
+    line-height: 1.6;
+    background-color: var(--light-bg);
+    color: var(--dark-color);
+}
+
+body.light-theme {
+    --color-primary: #e0e6ec;
+    --dark-color: #080707;
+    --light-bg: #c5a7c5;
+    --white: #c7c8ca;
+    --header-bg: #faf5f5;
+    --input-bg: #f9f3f3;
+}
+
+header {
+    background-color: var(--header-bg);
+    padding: 1rem 5%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+nav {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+nav ul {
+    display: flex;
+    gap: 20px;
+    list-style: none;
+}
+
+nav a {
+    color: var(--dark-color);
+    text-decoration: none;
+    font-weight: 600;
+}
+
+section {
+    padding: 60px 5%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+#sobre {
+    text-align: center;
+}
+
+.sobre-container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 40px;
+    margin-top: 30px;
+    flex-wrap: wrap;
+
+    background: rgba(255, 255, 255, 0.05);
+    padding: 30px;
+    border-radius: 15px;
+    backdrop-filter: blur(10px);
+    box-shadow: 0 8px 25px rgba(0,0,0,0.3);
+
+    max-width: 900px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.sobre-container img {
+    width: 160px;
+    height: 160px;
+    border-radius: 50%;
+    border: 3px solid #8b5cf6;
+    box-shadow: 0 0 20px rgba(139,92,246,0.6);
+}
+.sobre-texto {
+    max-width: 500px;
+    text-align: left;
+}
+
+.sobre-texto h3 {
+    font-size: 24px;
+    margin-bottom: 10px;
+}
+
+.sobre-texto p {
+    margin-bottom: 10px;
+    line-height: 1.6;
+    opacity: 0.9;
+}
+
+.sobre-texto span {
+    color: var(--color-primary);
+    font-weight: bold;
+}
+
+h2 {
+    text-align: center;
+    margin-bottom: 30px;
+    position: relative;
+}
+
+h2::after {
+    content: "";
+    display: block;
+    width: 50px;
+    height: 3px;
+    background: var(--color-primary);
+    margin: 8px auto;
+}
+
+p {
+    text-align: center;
+}
+
+.projetos-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 25px;
+    margin-top: 30px;
+}
+
+.card-projeto {
+    background-color: var(--white);
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 6px #353535fb;
+    flex: 1 1 300px;
+    max-width: 400px;
+}
+
+form {
+    background: var(--white);
+    padding: 40px;
+    border-radius: 15px;
+    max-width: 500px;
+    margin: auto;
+    box-shadow: 0 04px 10px rgba(0,0,0,0.2);
+}
+
+.campo {
+    margin-bottom: 20px;
+    display: flex;
+    flex-direction: column;
+}
+
+label {
+    text-transform: uppercase;
+    font-size: 13px;
+    color: var(--dark-color);
+}
+
+input, textarea {
+    padding: 12px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    background: var(--input-bg);
+    color: var(--dark-color);
+}
+
+textarea {
+    min-height: 120px;
+    resize: vertical;
+}
+
+button {
+    padding: 14px;
+    background: var(--color-primary);
+    color: #4f4d4d;
+    border: none;
+    border-radius: 8px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #cba3cf;
+}
+
+#theme-toggle {
+    background: transparent;
+    border: none;
+    outline: none;
+    box-shadow: none;
+    font-size: 20px;
+    cursor: pointer;
+    padding: 0;
+}
+
+#theme-toggle:hover {
+    transform: scale(1.2);
+}
+
+footer {
+    text-align: center;
+    padding: 30px;
+    background-color: var(--header-bg);
+    color: var(--dark-color);
+    margin-top: 40px;
+}
+
+@media (max-width: 768px) {
+    header {
+        flex-direction: column;
+        padding: 1rem;
+    }
+
+    nav ul {
+        display: flex;
+        gap: 20px;
+    }
+
+    .card-projeto {
+        flex-basis: 100%;
+    }
+
+    .sobre-container {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .sobre-texto {
+        text-align: center;
+    }
+}
